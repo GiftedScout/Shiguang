@@ -1,0 +1,11 @@
+/data/
+/dist/
+/shiguang
+/*.exe
+*.json
+!demo.json
+*.bak
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
